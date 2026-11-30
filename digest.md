@@ -1,82 +1,82 @@
-# Digest: week of 23 November 2026
+# Digest: week of 30 November 2026
 
 ## Worth your time
 
-### Stop explaining the same correction to your AI every morning. A guide and five prompts to find which of four causes sent your agent off track and make the fix stick
+### 🎙️ How I AI: Fable 5.2 Review + How I fight token fraud as a solo founder + Building a Claude Code family OS
+Source: Lenny's Newsletter
+Date: 2026-11-16
+Link: https://www.lennysnewsletter.com/p/how-i-ai-fable-52-review-how-i-fight
+
+Scott Farrar, a math educator and parent, built a shared household brain using Claude Code and Obsidian, storing everything in inspectable markdown files rather than long chat threads. Claude turned photos of his appliances into a searchable warranty and repair inventory, organised a master household to-do list by priority and cost, and compared insurance quotes using the full context of his home. The system now surfaces overdue tasks and shows trips, tasks and daily suggestions on a wall display the whole family can see.
+Why this is useful to you: this is a concrete template for the personal admin agent you want to build, durable markdown files Claude can read and update beat relying on chat memory, and the same approach could work for tracking India Grace stock, suppliers or receipts.
+
+### 🎙️ How I AI: OpenClaw for executives: Automate every 1% annoyance
+Source: Lenny's Newsletter
+Date: 2026-11-23
+Link: https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives
+
+Ankit Maheshwari, CTO of Innovaccer, runs a personal AI chief of staff on a Mac Mini that handles approvals, orders his lunch, chases colleagues on Slack, books travel and controls his smart home. He started with a single bottleneck, a cron job briefing him on resumes to approve, then kept automating anything that annoyed him even slightly, splitting the work into specialised subagents with their own soul files and guardrails once one generalist agent started blending personas. He is now testing whether a cheap local model can replace Opus 5.5 for routine tasks to bring down a $500 to $600 monthly bill.
+Why this is useful to you: his 1% annoyance rule and start with one bottleneck approach is a practical way to begin building your own personal admin agents, and his point about specialised subagents plus guardrails is directly relevant as you build more complex skills and automations in Claude Code.
+
+### Executive Briefing: How to judge the AI answer nobody expected before your team reruns it or ships it. Four prompts, plus a brief for handing agents more of the work.
 Source: Nate B Jones
-Date: 2026-11-20
-Link: https://natesnewsletter.substack.com/p/long-running-ai-agents
+Date: 2026-11-29
+Link: https://natesnewsletter.substack.com/p/how-to-evaluate-ai-output
 
-Nate Jones explains why AI agents given hours or days on a task often repeat the same mistake, because they lack a way to recognise progress, retain feedback, or notice when the goal has changed. He offers a four cause diagnosis for working out why an agent went off track, plus prompts and worksheets for making a correction stick so you are not re-explaining it the next day.
-Why this is useful to you: a practical checklist for diagnosing why a Claude Code agent keeps repeating a fixed mistake on a longer task, useful as you build more automation for India Grace or your own admin.
+Nate Jones uses the story of a physicist who nearly dismissed an AI answer that turned out to contain a genuine mathematical insight to argue that great or try again are not enough reactions to an unexpected AI output. He proposes keeping your own answer private until you compare it with the AI's, pinpointing exactly where you disagree, whether it is a fact, an assumption, a priority or a tradeoff, and designing a test that could actually change your mind before you look at the result.
+Why this is useful to you: this gives you a structured way to sanity check AI output on real decisions, such as a finance or cash flow analysis for India Grace, instead of just accepting or rerunning it, and his section on handing agents more autonomy is relevant to how much you let your own agents run unsupervised.
 
-### Current Stack
+### Code-driven AI illustrations are more useful than images from dedicated image models
+Source: Simon Willison
+Date: 2026-11-28
+Link: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+
+Simon Willison shows that recent frontier models are good enough at writing SVG, HTML and other code based visuals that this is often more useful than using a dedicated image model, because the output stays fully editable afterwards. He walks through designing a poster with Gemini 4 Neon by iterating in plain language, then opening the resulting SVG in a tool like Inkscape or Illustrator to tweak it directly, and notes the same code driven approach now extends to game assets and other visual formats.
+Why this is useful to you: for India Grace, this points to a cheaper and more flexible way to produce or adapt visuals such as ad creative or mockups, since you or your team can keep editing the result with ordinary design tools instead of regenerating a whole new image each time.
+
+### Astra, Neon, Opus or Fable: which one fits your work? The prompt guide that answers it for your actual tasks, plus the model I start with for each kind of work.
+Source: Nate B Jones
+Date: 2026-11-23
+Link: https://natesnewsletter.substack.com/p/judge-ai-models
+
+Nate Jones argues that judging a new model by whether it feels better to work with is becoming unreliable, since a model can be worse for your daily writing or coding while being a real advance for messier, higher stakes problems. He offers two prompts, one to work out what your task actually requires and one to help pick a model and design a handoff between models, plus a table of where he currently starts with Astra, Neon, Opus and Fable.
+Why this is useful to you: as you use several different models and tools for Claude Code, India Grace work and personal projects, this gives you a way to match the model to the task rather than defaulting to whichever one impressed you last, and a method for handing work between models when one gets stuck.
+
+### Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark
+Source: Lenny's Newsletter
+Date: 2026-11-25
+Link: https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude
+
+Lenny Rachitsky ran the newest frontier models, including GPT-6.2 Astra and Sol, Claude Fable 5.2 and Opus 5.5, and Gemini 4 Neon and Carbon, through a 25-task benchmark covering coding, writing, creative work, video, prototyping and personal assistant tasks, blind scored and blended with LLM as judge ratings. Gemini 4 Neon came out on top overall, including on a new Annoyance Bench built from his own agent session data, though the episode also covers where each model shines, including where Fable 5.2 is strongest and where he would avoid it.
+Why this is useful to you: a practical, task by task comparison like this is more useful than a single leaderboard number when deciding which model to reach for on a given India Grace or personal task, and the idea of an Annoyance Bench built from your own sessions is a neat way to judge tools against your actual workflow.
+
+### Interface Friction Is AI's Most Underrated Problem
 Source: Daniel Miessler
-Date: 2026-11-21
-Link: https://danielmiessler.com/blog/current-stack?utm_source=rss&utm_medium=feed&utm_campaign=website
+Date: 2026-11-27
+Link: https://danielmiessler.com/blog/ai-interface-friction?utm_source=rss&utm_medium=feed&utm_campaign=website
 
-Daniel Miessler shares the exact tools he currently runs on: Claude Code and his own LifeOS for software, Claude Fable 5.2 and Opus 5.5 alongside GPT-6.2 Sol and Gemini 4 Neon for models, and a home setup of Mac minis and GPU boxes for hardware.
-Why this is useful to you: seeing which models and tools a serious practitioner actually reaches for day to day is a quick way to benchmark your own Claude Code and automation setup against current practice.
+Daniel Miessler argues that AI's usefulness is held back less by raw capability than by interface friction, the mental cost of stopping what you are doing to go and ask an AI something in a separate app. He points to tools like Claude integrated directly into Slack, where you can simply ask for something and it gets done and even scheduled to repeat, as an early example of AI becoming a standing capability rather than a destination you have to visit.
+Why this is useful to you: this is a useful lens for your own automation and skills work, since reducing the number of steps between wanting something done and an agent doing it is often more valuable than a smarter model, and worth thinking about as you decide where your personal and India Grace agents should sit.
 
-### 🎙️ How I AI: How this founder built a better Duolingo with Codex
-Source: Lenny's Newsletter
-Date: 2026-11-09
-Link: https://www.lennysnewsletter.com/p/how-i-ai-how-this-founder-built-a
+### Three LLM inflection points in twelve months
+Source: Simon Willison
+Date: 2026-11-24
+Link: https://simonwillison.net/2026/Nov/24/llm-inflection-points/
 
-William Imoh describes building his language learning app Mural natively for iOS and Android using Codex, despite never having written Swift, by letting the agent follow his product vision rather than his own existing skills. He also runs his 25 person company with a team of named AI agents given clear roles and broad access to tools like Google Workspace, Notion and QuickBooks, and says better models have made most of his old skill libraries unnecessary.
-Why this is useful to you: his approach of giving agents clear roles and broad tool access, while writing requests as structured problems rather than vague instructions, is directly transferable to how you set up Claude Code skills and automations for your own projects.
-
-### Fable 5.2 is the New Bazooka
-Source: Zvi Mowshowitz
-Date: 2026-11-16
-Link: https://thezvi.substack.com/p/fable-52-is-the-new-bazooka
-
-Zvi Mowshowitz argues Claude Fable 5.2 is not a better daily driver than Claude Opus 5.5 for most tasks, but is the model to reach for on difficult, complex or long running work, and notes it is now cheaper and up to two and a half times faster than its predecessor if you pay a premium. He also covers early signs of improved robotics and hardware control in the new model.
-Why this is useful to you: a useful rule of thumb for when to pay for the top tier Claude model versus a cheaper one, which matters as you decide which model to use for different India Grace or personal tasks.
-
-### Meta Ads Promotions and Email Sign-up Offers: What They Do and How to Turn Them Off
-Source: Jon Loomer (Meta ads)
-Date: 2026-11-17
-Link: https://www.jonloomer.com/meta-ads-promotions-email-sign-up-offers/
-
-Jon Loomer explains a Meta ads feature that can automatically highlight a promo code on your ads, pulled from codes you created, codes found in your ad copy, or codes crawled from your website, even if you never intended to offer one. He walks through where the setting appears during ad creation and how to turn it off at the account level if you do not want Meta choosing discounts on your behalf.
-Why this is useful to you: worth checking directly against India Grace's Meta ads account, since an old or forgotten promo code could be getting applied automatically without your knowledge.
-
-### How I fight token fraud as a solo founder
-Source: Lenny's Newsletter
-Date: 2026-11-16
-Link: https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo
-
-Claire Vo, solo founder of the AI platform ChatPRD, explains how fraudsters farmed her free trials, resold promo codes, and even installed a custom MCP server that ran as a round the clock compute worker, costing her tens of thousands of dollars. She walks through the six abuse patterns she found, the business and technical controls that actually slowed it down, and why she eventually killed free trials for good.
-Why this is useful to you: as you build more of your own automations and MCP connected agents, this is a useful checklist of how AI tools and open access can be abused, worth bearing in mind if you ever open up anything you build to other users.
-
-### Every Site We Launched in the Last 18 Months
-Source: Daniel Miessler
-Date: 2026-11-20
-Link: https://danielmiessler.com/blog/sites-we-launched-2026?utm_source=rss&utm_medium=feed&utm_campaign=website
-
-Daniel Miessler catalogues the 40 public websites he and his team have launched in 18 months, most of them built quickly to answer one specific question or make one argument, including a personal page written so AI agents can read his goals and projects as easily as people can.
-Why this is useful to you: a reminder that a small, fast built page can be a useful automation output in itself, and the idea of an agent readable personal or business profile page is one you could borrow for your own AI building practice.
-
-### First principles: What it takes to be a great product manager in the AI era | Sherif Mansour
-Source: Lenny's Newsletter
-Date: 2026-11-22
-Link: https://www.lennysnewsletter.com/p/first-principles-what-it-takes-to
-
-In this interview, Atlassian's Sherif Mansour argues a product manager's main job is building a shared brain across their team, describes three types of PM, and discusses why PM roles and junior hiring are growing even as AI takes on more of the work.
-Why this is useful to you: as you build your own product thinking skills during your MBA, this frames how AI is changing the PM role rather than replacing it, useful context as you think about where you add value in your own ventures.
+From a keynote at the AI Engineer Code Summit, Simon Willison traces three moments in the past year when coding agents became noticeably more useful, Claude Opus 4.5 and OpenAI's Codex models arriving within the same month last November, and the arrival of what he calls Fable class models in mid 2026, which behave more proactively and can take on larger chunks of work unsupervised. He reflects on how each shift changed what he was willing to hand over to an agent versus do himself.
+Why this is useful to you: this is a useful timeline for understanding why Claude Code and similar tools feel different to work with every few months, which is directly relevant to how you plan to use and teach yourself these tools going forward.
 
 ## Major news
 
-- Anthropic released Claude Mythos 5.2, a more permissive sibling model to Fable 5.2 aimed at biology and cybersecurity use cases, alongside a detailed safety and alignment system card: https://thezvi.substack.com/p/fable-and-mythos-52-the-system-card
-- OpenAI's new GPT-6.2 Astra is the first of its models to publicly cross the High risk threshold for AI self improvement, according to its own system card: https://thezvi.substack.com/p/gpt-62-astra-and-sol-the-system-card
-- Alignment researcher Paul Christiano told Dwarkesh Patel there is a one in three chance of superintelligence capable of overthrowing a government within a year on the current trajectory: https://www.dwarkesh.com/p/paul-christiano-2
+- Working with mathematician Levent Alpoge, Claude produced what the Lean and Mathlib communities have verified as a correct proof of the Riemann Hypothesis, long seen as a benchmark for how far AI reasoning could go: https://thezvi.substack.com/p/claude-and-levent-alpoge-prove-the
+- A new version of Claude Fable more than doubled its predecessor's score on a simulated robotics benchmark, extending its reasoning and coding advantage into physical control tasks: https://natesnewsletter.substack.com/p/ai-robotics-bitter-lesson
+- A Dutch forensic report found an agentic AI attack framework called ARTEX took 1.3 seconds to seize an admin account and 20 minutes to take full control of a server, and Microsoft says the same framework is now used by the Chinese state-sponsored group Salt Typhoon: https://www.exponentialview.co/p/ev-612
 
 ## Ideas to try
 
-- Borrow Nate Jones's four cause diagnosis for any Claude Code automation you run repeatedly, such as the digest script itself, writing the fix down once so you are not re-explaining the same correction each run.
-- Check India Grace's Meta ads account for the automatic promo code highlighting Jon Loomer describes, in case an old or unintended code is being surfaced on ads without you realising.
-- Use Daniel Miessler's current stack and William Imoh's agent setup as a prompt to review your own Claude Code models, skills and MCP connections, dropping anything newer models have made redundant and keeping only what is still earning its place.
+- Use Simon Willison's code-driven SVG approach for India Grace's next piece of ad or lookbook creative: ask Claude or Gemini to draft a design in SVG or HTML, then hand the result to your usual design tool for final edits rather than regenerating a bitmap image from scratch each time.
+- Pick one small, recurring personal admin annoyance, an unread supplier email, a weekly stock check, a receipt to file, and build a single Claude Code skill for it this week, following Ankit Maheshwari's start with the bottleneck approach rather than trying to design a full personal assistant upfront.
+- Next time an AI answer on an India Grace finance or cash flow question does not match what you expected, try Nate Jones's method: write down your own answer first, then find the exact point where you and the AI disagree before deciding who is right.
 
 ## Sources that failed
 
