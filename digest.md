@@ -1,84 +1,85 @@
-# Digest: week of 14 December 2026
+# Digest: week of 21 December 2026
 
 ## Worth your time
 
-### 1. How Metaview hit 90% AI adoption company-wide | Nick Mayhew
-Source: Lenny's Newsletter, 9 December 2026
-Link: https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company
+### 1. How two basketball coaches built an AI assistant coach with Claude Code | Bill Dettering and Mike Murphy (Hoopsalytics)
+Source: Lenny's Newsletter | Date: 7 December 2026
+Link: https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built
 
-Metaview's ops and finance teams used Claude Code to turn a single spreadsheet that only one person understood into an analytics database wrapped in an MCP server, so anyone in the company can now ask plain language questions and get answers from live company data. The episode shows a live query breaking down AI adoption by team and tool, and explains how Metaview's head of finance went from spreadsheets to shipping pull requests, plus why they built their own internal coding agent rather than buying one.
+Bill Dettering and Mike Murphy, high school basketball coaches, used Claude Code to add an AI assistant coach to their existing PHP and MySQL platform, Hoopsalytics. They encoded their own coaching judgment into prompts, turning raw box scores and game data into scouting reports, lineup recommendations and shooting evaluations phrased in language their players already understand. A scouting process that used to take six hours of video review now takes minutes, and they test and swap models using OpenRouter rather than committing to one provider.
 
-Why this is useful to you: This is a close template for India Grace, turning scattered finance or stock spreadsheets into a database you or your sister can query in plain language with Claude Code and an MCP server, without needing to learn SQL.
+Why this is useful to you: It is a concrete template for turning your own judgment into a Claude Code skill, in India Grace or your own practice, rather than hoping a generic prompt gets the nuance right.
 
-### 2. I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.
-Source: Lenny's Newsletter, 11 December 2026
-Link: https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed
+### 2. Your company won't let you get good at AI, so practice at home. Paste the companion guide's first prompt, complain about your week and get a useful result in 15 minutes.
+Source: Nate B Jones | Date: 15 December 2026
+Link: https://natesnewsletter.substack.com/p/ai-at-work-falling-behind
 
-Claire Vo reviews OpenAI's new GPT-6.3 Astra model paired with Codex's new Persistent Mode, describing a 72 hour stretch where she removed almost 250,000 lines of code across three repos using a 70 subagent overnight run, plus everyday tasks like closing the books, researching stock and redesigning a front end. She is candid that Astra is a strong engineer but a poor project manager, and explains when she still switches to Claude or Gemini instead.
+Nate Jones argues that waiting for your employer to sanction AI experimentation leaves you permanently behind people who practice on their own time, and he walks through a specific exercise: paste a frustration from your week into AI, let it ask clarifying questions, and build something useful from it in about 15 minutes. He frames the real skill gap as not knowing a particular tool but being able to improve your own use of AI faster than the field moves.
 
-Why this is useful to you: It is a real worked example of letting an agent run long, unattended jobs and of switching between models for different tasks, both patterns worth testing on India Grace's own admin and finance work.
+Why this is useful to you: It is a direct, low stakes way to build your Claude Code fluency outside work, using your own weekly frustrations as the raw material rather than a textbook exercise.
 
-### 3. A Unified Theory of the Harness vs. Models Debate
-Source: Daniel Miessler, 8 December 2026
-Link: https://danielmiessler.com/blog/harness-vs-models-unified-theory?utm_source=rss&utm_medium=feed&utm_campaign=website
+### 3. Executive Briefing: MongoDB's Pete Johnson asks leaders which AI model will be best for their agents in 18 months. Why your company's memory could matter more.
+Source: Nate B Jones | Date: 20 December 2026
+Link: https://natesnewsletter.substack.com/p/enterprise-ai-agent-memory
 
-Miessler argues the harness versus models debate is a false choice: as models get smarter, the scripts and rules inside your Claude Code skills, hooks and workflows should stop telling the AI how to do a task and focus instead on what the ideal result looks like. He includes the exact prompt he uses to have his own AI assistant audit his harness and separate "how" instructions from "what" preferences.
+Nate Jones argues that as models converge in capability, the real differentiator for a company's agents becomes its memory system, the layer that stores what has already been learned so it survives a model swap. He covers a real case of two and a half years of code review comments being turned into an automated reviewer, a study of support staff showing where institutional memory has the most economic value, and a suggested January exercise to find the corrections your own workflow keeps repeating.
 
-Why this is useful to you: It is a concrete prompt and framework for reviewing your own Claude Code skills and memory setup, useful as you keep building out your personal automation practice.
+Why this is useful to you: It gives you a concrete way to think about memory for any agent or skill you build in Claude Code, so your setup keeps its value even as you move between models.
 
-### 4. Anthropic's 16-agent compiler stalled until a human redesigned the work. Why adding a 17th agent wouldn't have helped, and what did.
-Source: Nate B Jones, 10 December 2026
-Link: https://natesnewsletter.substack.com/p/when-to-use-multi-agent-ai
+### 4. You could tell an engineer what's wrong with software you'd never know how to build. How you'd start building it yourself, from phone videos to the first two prompts.
+Source: Nate B Jones | Date: 18 December 2026
+Link: https://natesnewsletter.substack.com/p/gpt-6-3-astra-review
 
-Jones pushes back on the idea that throwing more agents at a problem automatically helps, arguing that many AI swarm failures come from organisational disagreement rather than a lack of intelligence. He lays out four different multi-agent patterns that each fit different kinds of work, when to let a model organise its own team rather than hand build an agent hierarchy, and a simple test for whether a swarm's result will actually hold up.
+Nate Jones reviews GPT-6.3 Astra and its new Persistent mode, which lets a coding agent work for hours or overnight on a task, and walks through a worked example of a non coder building working practice software from a dance teacher's phone videos, including the first two prompts used. He also covers how to find recurring customer or user problems and bring fixes to a team the next working day.
 
-Why this is useful to you: Useful groundwork before you design any multi-agent Claude Code workflow of your own, so you add agents where they genuinely help rather than where they just add noise.
+Why this is useful to you: The worked, non coder build example is a useful pattern for how you could use Claude Code or a similar agent to build small tools for India Grace or your own admin without writing code yourself.
 
-### 5. Check Your Breakdowns: Meta May Be Using AI Text You Turned Off
-Source: Jon Loomer (Meta ads), 8 December 2026
-Link: https://www.jonloomer.com/meta-ai-generated-text-turned-off/
+### 5. 🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide
+Source: Lenny's Newsletter | Date: 14 December 2026
+Link: https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how
 
-Loomer found that Meta was still inserting AI generated ad text and emojis into his ads even though he had switched off AI generated text options and set explicit Branding restrictions, including a Restricted Words list. He confirms the settings were genuinely off and walks through how he traced the problem using the breakdown by text report.
+In this podcast episode, product leader Claire Vo puts GPT-6.3 Astra and Codex's new Persistent mode through 72 hours of real work spanning code cleanup, QA, accounting, stock research and animated video, finding Astra excellent at execution but weaker at product judgment over long autonomous runs. She also covers how Metaview reached 90 percent AI adoption company wide.
 
-Why this is useful to you: Worth checking on India Grace's own ad account. Run a breakdown by text on recent campaigns to confirm Meta is actually honouring your branding and restricted word settings rather than silently overriding them.
+Why this is useful to you: The accounting and stock research use cases, and the point about trusting a model to execute but not to decide what to build, map directly onto how you might use AI for India Grace's finance and stock work.
 
-### 6. Customer Lifecycle Strategy Updates
-Source: Jon Loomer (Meta ads), 7 December 2026
-Link: https://www.jonloomer.com/qvt/customer-lifecycle-strategy-updates/
+### 6. Should You Turn Off Meta’s Automatic Events?
+Source: Jon Loomer (Meta ads) | Date: 15 December 2026
+Link: https://www.jonloomer.com/should-you-turn-off-meta-automatic-events/
 
-Meta has updated its Customer Lifecycle Strategy setting, the control that lets you choose between acquiring new customers or getting conversions from your whole audience. You can now turn off the automatic customer exclusion that used to be forced on, and audience labels now have more influence over which audiences Meta suggests for exclusion, though its auto detected suggestions are still often outdated.
+Jon Loomer tests Meta's AI driven Automatic Events feature, which scans a website and proposes standard conversion events to add automatically, and finds it recommending several events he already fires manually under different conditions, which would have created duplicate, inflated conversion counts if accepted without checking. He recommends reviewing each suggested event against your existing setup before approving it, since Meta's Events Manager does not show which page triggers each one.
 
-Why this is useful to you: If India Grace runs new customer acquisition campaigns, this change means you can regain control over which audiences get excluded rather than accepting Meta's forced defaults.
+Why this is useful to you: This is directly applicable to India Grace's Meta ads account, since accepting these recommendations unchecked could silently distort your conversion reporting and the campaign optimisation based on it.
 
-### 7. A web app for running live transcription through Cohere Transcribe 2
-Source: Simon Willison, 7 December 2026
-Link: https://simonwillison.net/2026/Dec/7/transcribe-2/
+### 7. Value Rules for Placements Update When Lowering Bids
+Source: Jon Loomer (Meta ads) | Date: 14 December 2026
+Link: https://www.jonloomer.com/qvt/value-rules-placements-lowering-bids/
 
-Willison used Claude Opus 5.5 to build a live transcription web app around Cohere's new open licence Transcribe 2 speech to text models, kicking the whole project off from his phone using Claude Code's Remote Control feature to run a session on his home computer. The resulting app detects pauses in speech to deliver results as you talk, rather than waiting for you to finish.
+Meta has cut the maximum bid reduction advertisers can apply to a placement through value rules from 90 percent to 50 percent, effectively ending the ability to fully exclude a weak placement like Audience Network from Sales, Leads, Engagement and App Promotion campaigns. Jon Loomer judges the practical impact as limited for most Sales and Leads campaigns, but notes it matters more for Engagement campaigns optimising for video views.
 
-Why this is useful to you: A good demonstration of starting and steering a real Claude Code build entirely from your phone, directly relevant if you want to manage personal admin or small projects on the go.
+Why this is useful to you: If India Grace's Meta campaigns use value rules to steer spend away from weak placements, this caps how far you can push that lever, and it is worth checking in your own account.
 
-### 8. Dictation on a Foot Pedal, a Hotkey, and a Mouse Button
-Source: Daniel Miessler, 7 December 2026
-Link: https://danielmiessler.com/blog/dictation-pedal-key-mouse?utm_source=rss&utm_medium=feed&utm_campaign=website
+### 8. Lies, Damned Lies, and AI Benchmarks
+Source: Hamel Husain | Date: 17 December 2026
+Link: https://hamel.dev/blog/posts/benchmarks/
 
-Miessler's AI assistant describes the small automation it built so he can start dictating to it from a foot pedal, a keyboard shortcut or a mouse button, with careful logic so a quick tap keeps dictation running while a longer hold stops it and only presses enter once the transcription has actually finished. It is a good example of iterating a small personal automation over several months rather than getting it right first time.
+Hamel Husain surveys recent audits of popular public AI benchmarks and finds widespread problems, including impossible tasks, grading errors, and scores that swing by 20 points or more just from rerunning the same model and judge, which undermines the model leaderboards that get cited when choosing which AI to use. He argues these flaws mean benchmark scores should not substitute for testing a model on your own real tasks.
 
-Why this is useful to you: A useful pattern for your own personal admin agents: small, reliable automations built around existing apps, refined gradually, rather than one big complex build.
+Why this is useful to you: It is a useful caution for how you choose between Claude, GPT and other models for your own work and for India Grace, favouring your own quick tests over trusting a leaderboard ranking.
 
 ## Major news
 
-- Anthropic has raised its risk assessment for its newest internal model, Model 7, now rating the risk from automated AI research and development as "uncertain" rather than "low". https://www.anthropic.com/news/risk-report-updates
-- Anthropic and OpenAI issued a joint statement on cryptographic weaknesses found while testing unreleased models, urging a faster move to post-quantum standards. https://www.anthropic.com/news/joint-statement-cryptography
-- OpenAI released GPT-6.3 Astra, already drawing attention for surprisingly strong video and 3D generation capability. https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
+- OpenAI released GPT-6.3 Astra on 11 December, a well received upgrade with a new Persistent mode that lets its coding agent work for hours unsupervised: https://thezvi.substack.com/p/almost-everybody-likes-astra-63
+- Anthropic says it will block its next Opus model from doing research on LLM pretraining, deliberately slowing its own pace of AI research for safety reasons: https://www.anthropic.com/news/expanding-safeguards-ai-research
+- Anthropic's internal "Model 7" has raised its own risk assessment for misalignment and automated AI research from low to uncertain, one of its most significant safety disclosures yet: https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7
+- Attorneys general from four US states sued OpenAI, Anthropic, Google, Meta and others, seeking a court order to halt training of new models until safety can be proven: https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt
 
 ## Ideas to try
 
-1. Audit India Grace's Meta ad account with a breakdown by text report, and confirm your Branding, Text Tone and Restricted Words settings are actually being honoured rather than silently overridden, following the method in the Jon Loomer piece above.
-2. Try building a small MCP wrapped database for one piece of India Grace data you currently track in a spreadsheet, such as stock or cash flow, so you or your sister can query it in plain language with Claude Code, following the pattern Metaview used.
-3. Run Daniel Miessler's harness audit prompt against your own Claude Code skills and memory files, separating out instructions that tell Claude "how" to do something from notes on "what" you actually want, and trim the ones a smarter model no longer needs.
+1. Check India Grace's Meta Events Manager for the "Add missing events" alert Jon Loomer describes. Review each recommended event against what you already fire manually before accepting it, so you do not create duplicate conversion events that inflate reported performance.
+2. Following the Hoopsalytics example, write a Claude Code skill that encodes your own judgment on one recurring India Grace decision, such as when to reorder stock or what counts as a healthy cash position, using the language you already use, the way Bill and Mike encoded their coaching vocabulary into prompts.
+3. Use the approach in Nate Jones' practice at home piece: pick one personal admin task you repeat weekly, paste a rough complaint about it into Claude, and build a small working prompt or skill for it in 15 minutes, rather than waiting for work to hand you a sanctioned project to practice on.
 
 ## Sources that failed
 
-- swyx, Latent Space: could not connect to the feed (network access to latent.space was blocked)
-- Claude Code releases: the releases feed returned an HTTP 403 error
+- swyx, Latent Space: could not connect (host not reachable from this environment)
+- Claude Code releases: fetch failed with HTTP 403
